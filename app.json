@@ -1,0 +1,21 @@
+{
+  "expo": {
+    "name": "ChadWallet",
+    "slug": "ChadWallet",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "scheme": "chadwallet",
+    "newArchEnabled": true,
+    "android": {
+      "package": "xyz.chadwallet.www",
+      "adaptiveIcon": {
+        "backgroundColor": "#0A0A0F"
+      }
+    },
+    "ios": {
+      "bundleIdentifier": "xyz.chadwallet.www",
+      "supportsTablet": false
+    }
+  }
+}

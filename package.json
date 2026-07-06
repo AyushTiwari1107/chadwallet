@@ -1,0 +1,57 @@
+{
+  "name": "ChadWallet",
+  "version": "1.0.0",
+  "private": true,
+  "main": "index.js",
+  "scripts": {
+    "start": "expo start",
+    "android": "expo run:android",
+    "ios": "expo run:ios",
+    "prebuild": "expo prebuild",
+    "lint": "eslint .",
+    "postinstall": "patch-package"
+  },
+  "dependencies": {
+    "@react-native-async-storage/async-storage": "~2.1.0",
+    "@react-navigation/bottom-tabs": "^6.5.20",
+    "@react-navigation/native": "^6.1.18",
+    "@react-navigation/native-stack": "^6.9.26",
+    "@solana/web3.js": "^1.95.0",
+    "@supabase/supabase-js": "^2.43.4",
+    "axios": "^1.7.2",
+    "bs58": "^5.0.0",
+    "buffer": "^6.0.3",
+    "expo": "~53.0.0",
+    "expo-auth-session": "~6.2.1",
+    "expo-clipboard": "~7.1.0",
+    "expo-crypto": "~14.1.0",
+    "expo-haptics": "~14.1.0",
+    "expo-linear-gradient": "~14.1.0",
+    "expo-status-bar": "~2.2.0",
+    "expo-web-browser": "~14.2.0",
+    "nativewind": "^4.1.0",
+    "react": "19.0.0",
+    "react-native": "0.79.2",
+    "react-native-dotenv": "^3.4.1",
+    "react-native-gesture-handler": "~2.24.0",
+    "react-native-get-random-values": "^1.11.0",
+    "react-native-reanimated": "~3.17.0",
+    "react-native-safe-area-context": "~5.4.0",
+    "react-native-screens": "~4.10.0",
+    "react-native-svg": "~15.11.0",
+    "react-native-toast-message": "^2.2.0",
+    "react-native-url-polyfill": "^2.0.0",
+    "react-native-webview": "~13.13.0",
+    "tailwindcss": "^3.4.4"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.24.7",
+    "@types/react": "^18.3.3",
+    "patch-package": "^8.0.1",
+    "prettier": "^3.3.2",
+    "typescript": "^5.5.2"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
